@@ -2,6 +2,13 @@
 
 **[Русская версия → README.md](README.md)**
 
+<p>
+  <a href="https://www.youtube.com/@Black_Triangle"><img src=".github/channels/youtube.svg" alt="YouTube · Black Triangle" width="132" height="36"></a>
+  <a href="https://t.me/black_triangle_tg"><img src=".github/channels/telegram.svg" alt="Telegram · Black Triangle" width="132" height="36"></a>
+  <a href="https://max.ru/black_triangle_tg"><img src=".github/channels/max.svg" alt="MAX · Black Triangle" width="132" height="36"></a>
+  <a href="https://vkvideo.ru/@club236684424"><img src=".github/channels/vk-video-en.svg" alt="VK Video · Black Triangle" width="132" height="36"></a>
+</p>
+
 An AI-first, Photoshop-style graphics editor: layers, masks, selections,
 brushes — with native integration of local SAM 2.1 segmentation, the
 polza.ai image-generation hub, and an AI assistant (Claude Code) that
